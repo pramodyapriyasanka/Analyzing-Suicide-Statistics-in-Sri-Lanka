@@ -10,7 +10,7 @@ An insightful data analytics project using **Power BI** to explore, model, and u
 ---
 
 ## 📊 Dashboard Preview
-![Suicide Statistics Dashboard Preview](images/dashboard.jpg)
+![Suicide Statistics Dashboard Preview](dashboard.jpg)
 
 ---
 
